@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # Image Upscaling with SRGAN
 
 This project uses a Super-Resolution Generative Adversarial Network (SRGAN) to upscale images while maintaining their aspect ratio. The script processes all images in an input folder and saves the upscaled images in an output folder.
